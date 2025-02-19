@@ -12,6 +12,8 @@ To Install on Synology
 9. Click "Done"
 
 ### docker-compose.yml for Synology NAS systems:
+Courtesy of Reddit user /u/enieuwy from [this comment](https://www.reddit.com/r/changedetectionio/comments/194ozwa/comment/ma5tpo7/) on /r/changedetectionio.
+
 ```
 services:
   changedetection:
