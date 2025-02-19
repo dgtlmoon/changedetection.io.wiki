@@ -14,6 +14,10 @@ Also https://github.com/dgtlmoon/changedetection.io/issues/407 (rPi "permission 
 ## Email
 - Using a `@` in your mailtos/smtps password, see https://github.com/caronc/apprise/issues/400
 - There are specific apprise helpers for yahoomail, gmail, etc https://github.com/caronc/apprise/wiki/Notify_email
+- If your mail server uses your full email address as your username and you are getting "is not a valid AppRise URL", try this format
+```
+mailto://{server}?user={username}&pass={password}`
+```
 - See more info about `mailto://` here https://github.com/caronc/apprise/wiki/Notify_email
 
 ### Example
