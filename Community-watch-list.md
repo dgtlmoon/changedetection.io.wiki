@@ -23,9 +23,3 @@ Here is the place to share your watch list with the community.
 |[Final Fantasy XIV Official Announcements (NA)](https://na.finalfantasyxiv.com/lodestone/topics/)|2022-08-28|https://changedetection.io/share/J0evuN4GzuIa|Watch for official announcements on the website from the Final Fantasy XIV developers. Filters on the post title css class and uses a spoofed User Agent to avoid browser compatibility warnings. Should work for other regions by changing NA in the URL to whatever region you choose.|
 
 # Country specific
-
-## French
-
-|site|date added|[shared url](https://github.com/dgtlmoon/changedetection.io/wiki/Sharing-a-Watch)|comment|
-|----|----------|----------|-------|
-|[dealab bestware](https://www.dealabs.com/codes-promo/bestware.com)|2022-07-30|[dealab bestware](https://changedetection.io/share/TxQWgTNRvH4a)|watch for coupons for bestware.com webiste|
