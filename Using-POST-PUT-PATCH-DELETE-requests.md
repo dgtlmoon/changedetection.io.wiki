@@ -15,3 +15,5 @@ Here you can then set
 - GET (the default)
 
 ( Added in https://github.com/dgtlmoon/changedetection.io/pull/325 )
+
+For example, then you could add some JSON payload text to the **Request body** field and `content-type: application/json` to the **Request headers** field, so that would mean you have change detection/alerts of making a POST JSON request, pretty cool!
