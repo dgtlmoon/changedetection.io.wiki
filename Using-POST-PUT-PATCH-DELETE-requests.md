@@ -13,3 +13,5 @@ Here you can then set
 - DELETE
 - OPTIONS
 - GET (the default)
+
+( Added in https://github.com/dgtlmoon/changedetection.io/pull/325 )
