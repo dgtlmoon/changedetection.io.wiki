@@ -7,7 +7,7 @@ To change the request type access **EDIT** of a watch, then **REQUEST** tab, the
 <img alt="custom http fetch methods for page change detection and alerts" src="https://github.com/user-attachments/assets/22e0301e-1a2a-41e6-82da-654814409e52" />
 
 
-( In this example screenshot, my system settings default are already set to `Basic fast Plaintext/HTTP Client` )
+_( In this example screenshot, my system settings default are already set to `Basic fast Plaintext/HTTP Client` )_
 
 Here you can then set the request type instead of the regular `GET` request for your change detection
 
