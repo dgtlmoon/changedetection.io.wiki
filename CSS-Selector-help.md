@@ -45,6 +45,12 @@ filter: `//h3/parent::a//@href`
 //img//@src
 ```
 
+Select all `img` `src` tags and make it a list of text
+
+```
+xpath:string-join(//img/@src, codepoints-to-string(10))
+```
+
 # Select just the first instance of something
 ```
 xpath:(//h3[contains(@class, 'PagePromo-title')])[1]
