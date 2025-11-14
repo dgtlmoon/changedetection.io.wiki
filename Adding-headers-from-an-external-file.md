@@ -27,3 +27,8 @@ The UUID used above can be seen in the **[Edit]** link of the page in the UI (Or
 If your tag is something like `Favourite` then
 
 `/datastore/headers-favourite.txt`
+
+All spaces and other charactors are removed and the tag name is always lower case, for example
+
+`GitHub Releases` -> `headers-githubreleases.txt`
+
