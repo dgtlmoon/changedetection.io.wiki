@@ -18,13 +18,13 @@ Requires [Playwright driver enabled](https://github.com/dgtlmoon/changedetection
 
 At http://www.quotationspage.com/random.php ( shared watch import link https://changedetection.io/share/qvQ8NFFxQsMa )
 
-```
+```javascript
 document.querySelector("input[name=homesearch]").value="cause and effect";
 document.querySelector("input[name=startsearch]").click();
 ```
 
 ### Login to some portal with username and password
-```
+```javascript
 document.querySelector("input[name=username]").value="big-john";
 document.querySelector("input[name=password]").value="secret";
 document.querySelector("input[type=submit]").click();
@@ -32,7 +32,7 @@ document.querySelector("input[type=submit]").click();
 
 ### Perform a Google Search
 
-```
+```javascript
 document.querySelector("input[type=text]").value="stripes on a tiger never fade";
 document.querySelector("input[value='Google Search']").click();
 ```
@@ -40,15 +40,45 @@ document.querySelector("input[value='Google Search']").click();
 
 Basically just search for the `<span>` containing `Reject all` and click it
 
-```
+```javascript
 document.evaluate("//span[contains(., 'Reject all')]", document, null, XPathResult.ANY_TYPE, null ).iterateNext().click();
 ```
 
 ### Accept cookie alert info
 https://edition.cnn.com ( shared watch import link https://changedetection.io/share/-ANRwLTBCNMa )
 
-```
+```javascript
 document.getElementById('onetrust-accept-btn-handler').click();
+```
+
+### Extract prices for sites that don't supply ld+json
+```javascript
+// this can be a parent div for the price, as long as we can extract the 
+// price from it using the regex below
+const ELEMENT_SELECTOR = ".wc-product-price";
+const REGEX = new RegExp(/[0-9]+(?:[\.,]*[0-9]{1,2})?/);
+const CURRENCY = "USD";
+
+var price = document
+  .querySelector(ELEMENT_SELECTOR)
+  .innerHTML.trim()
+  .match(REGEX)[0];
+var script = document.createElement("script");
+script.type = "application/ld+json";
+script.innerHTML = `{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "ProductName",
+  "image": "",
+  "offers": {
+    "@type": "Offer",
+    "url": "",
+    "priceCurrency": "${CURRENCY}",
+    "price": "${price}"
+  }
+}`;
+document.head.appendChild(script);
+
 ```
 
 ### Web page change alerts for BestBuy products
@@ -70,7 +100,8 @@ setInterval(function(){
 and "**Wait seconds before extracting text**" to around `5`
 
 If the page contains more then 3 products, you will also need to execute JS to scroll the page if you wish for it to properly check stock.
-```var notChangedStepsCount = 0;
+```javascript
+var notChangedStepsCount = 0;
 var scrollInterval = setInterval(function() {
     var element = document.querySelector("div.footer");
     if (element) { 
