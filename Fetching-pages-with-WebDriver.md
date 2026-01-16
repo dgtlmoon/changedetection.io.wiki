@@ -7,7 +7,7 @@ The backend can be configured to fetch pages via Chrome (ChromeDriver) using the
 ```
     browser-chrome:
         hostname: browser-chrome
-        image: selenium/standalone-chrome-debug:3.141.59
+        image: selenium/standalone-chrome-debug:4
         volumes:
             # Workaround to avoid the browser crashing inside a docker container
             # See https://github.com/SeleniumHQ/docker-selenium#quick-start
@@ -22,7 +22,7 @@ docker run -d \
   --restart unless-stopped \
   -p 4444:4444 \
   --shm-size="2g" \
-  selenium/standalone-chrome-debug:3.141.59
+  selenium/standalone-chrome-debug:4
 
 docker run -d \
   --name changedetectionio \
